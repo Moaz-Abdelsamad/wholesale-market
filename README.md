@@ -62,3 +62,5 @@ Computed from all 1,048,552 lines: total net sales of **5,151,894,425 EGP**.
 - `dashboard/sales-dashboard.xlsx`: the workbook with the dashboard page.
 - `data/wholesale-sample-500-rows.csv`: 500-line preview of the source data.
 - `assets/dashboard.png`: the dashboard as it opens.
+- [report-wholesale-market-dashboard.pdf](report-wholesale-market-dashboard.pdf): the written analysis, 5 pages. Where the revenue comes from by branch, department, group and item, with the method and the limits.
+- `analysis-wholesale-market-dashboard.py`: recomputes every figure in the report from the raw sheet.
